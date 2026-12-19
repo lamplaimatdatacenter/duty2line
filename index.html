@@ -87,41 +87,118 @@ button,.chip,.duty summary,.sug li,.tab{touch-action:manipulation}
 .xg{grid-template-columns:repeat(auto-fill,minmax(135px,1fr))}.xg .ck{font-size:14px;padding:10px}
 #ann{height:min(48vh,400px);font-size:15px}
 @media(max-width:380px){.wrap{padding-left:10px;padding-right:10px}.card{padding:14px 12px;border-radius:22px}.top{padding:8px 10px;gap:8px}.top img{width:40px;height:40px}.top h1{font-size:15px}.slot{grid-template-columns:58px 1fr;gap:6px}.sn{font-size:12.5px}.tab{font-size:13.5px;padding:8px 4px}.card h2,.fold{font-size:17px}}
+input[type=date],input[type=time]{font:inherit;font-size:16px!important;width:100%;border:1px solid #9fb6dd;border-radius:16px;padding:10px 14px;background:var(--in);color:var(--ink);min-height:48px;appearance:none;-webkit-appearance:none}
+.nav{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-bottom:14px;background:rgba(8,26,53,.92);border:1px solid var(--bd);border-radius:20px;padding:5px;position:sticky;top:6px;z-index:20;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.nv{border:0;background:transparent;color:var(--mu);border-radius:15px;padding:7px 2px;font-size:13px;line-height:1.2;display:flex;flex-direction:column;align-items:center;gap:2px;min-height:56px;font-weight:500;touch-action:manipulation}
+.nv i{font-style:normal;font-size:21px}.nv.on{background:var(--red);color:#fff;box-shadow:0 4px 14px #e3061344}
+.it{display:flex;gap:10px;align-items:flex-start;background:var(--card2);border:1px solid var(--bd);border-radius:16px;padding:10px 12px;margin-top:8px}
+.it .m{flex:1;min-width:0;word-break:break-word}.it small{display:block;color:var(--mu);font-size:13px;font-weight:300;line-height:1.4}
+.itx{flex:none;border:0;background:#dfe9ff;color:#b3202c;border-radius:12px;width:44px;height:44px;font-weight:600;font-size:16px}
+.tm{flex:none;min-width:82px;text-align:center;background:#7a0d16;color:#ffd2d5;border-radius:12px;padding:8px 6px;font-weight:500;font-size:14.5px}
+.pill{display:inline-block;font-size:12px;background:#1c3a6b;color:var(--mu);border-radius:99px;padding:1px 9px;margin-left:6px;font-weight:400;vertical-align:1px}.pill.now{background:#0b3a2c;color:#7df0b8}
+.sec2{margin:14px 0 2px;font-size:14px;color:var(--gold);font-weight:500}
+details.past summary{cursor:pointer;color:var(--mu);padding:10px 2px;list-style:none;font-size:14px}details.past summary::-webkit-details-marker{display:none}
+@media(max-width:380px){.nv{font-size:12px}.nv i{font-size:19px}.tm{min-width:70px;font-size:13.5px}}
+.cats{display:flex;flex-wrap:wrap;gap:8px}
+.cat{border:1.5px solid var(--bd);background:rgba(255,255,255,.05);color:var(--tx);border-radius:14px;padding:9px 14px;font-size:15px;min-height:44px;touch-action:manipulation}
+.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.row3 .btn{font-size:15px;padding:12px 4px;min-height:52px;white-space:nowrap;border-radius:16px}
+.pwo{position:fixed;inset:0;z-index:100;background:rgba(3,10,24,.82);display:flex;align-items:center;justify-content:center;padding:18px;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}.pwb{width:100%;max-width:360px;background:linear-gradient(180deg,var(--card),#081a35);border:1px solid #a3101c;border-radius:24px;padding:20px 16px}#pwI{text-align:center;letter-spacing:.35em;font-size:22px!important}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:rgba(255,255,255,.05);border-radius:16px;padding:4px;margin-bottom:12px}.seg button{border:0;background:transparent;color:var(--mu);border-radius:12px;padding:8px 6px;font-size:14px;line-height:1.25;min-height:50px;font-weight:500;touch-action:manipulation}.seg button.on{background:var(--red);color:#fff}
+.pr{background:var(--card2);border:1px solid var(--bd);border-radius:16px;padding:10px;margin-top:8px}.prh{display:flex;gap:8px}.prh input{flex:1;min-width:0}
+.edbox{margin-top:14px;padding-top:12px;border-top:1px solid var(--bd)}.er{display:grid;grid-template-columns:100px 1fr;gap:8px;padding:10px 0;border-top:1px dashed #24426f}.er>*{min-width:0}.en{font-size:14px;color:var(--gold);font-weight:500;padding-top:10px;word-break:break-word;line-height:1.3}
+.cat.on{background:var(--red);border-color:var(--red);color:#fff;font-weight:500}
+.it.col{flex-direction:column;gap:8px}.tkh{display:flex;align-items:center;gap:8px;width:100%}.sp{flex:1}
+.itx.ed{background:#1c3a6b;color:#dfe9ff}.old{color:#ffd88a!important}.bdg{display:inline-block;background:#1c3a6b;color:#bcd0f5;border-radius:8px;padding:1px 9px;margin-right:6px;font-size:13.5px;font-weight:500}
 </style></head><body>
 <div class="wrap">
 <div class="top"><img src="data:image/jpeg;base64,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" alt="LPDC"><h1>Lamplaimat <em>Police</em> Data Center<small>ระบบจัดเวร · สภ.ลำปลายมาศ</small></h1><button class="ib" id="reload" title="โหลดข้อมูลใหม่">↻</button></div>
 <div id="st"></div>
 
+<div class="nav" id="nav">
+<button class="nv on" data-p="ann"><i>📣</i>ประกาศเวร</button><button class="nv" data-p="roster"><i>🗂</i>จัดเวร</button><button class="nv" data-p="leave"><i>🏖</i>ลา</button><button class="nv" data-p="task"><i>📌</i>ภารกิจ</button>
+</div>
+<div class="pg" id="p-ann">
 <div class="card"><h2>ข้อความประกาศเวรประจำวัน</h2>
 <label>วันที่</label><select id="ad"></select>
 <textarea id="ann"></textarea>
-<div class="row2"><button class="btn sec" id="cp">📋 คัดลอก</button><button class="btn line" id="sh">💬 แชร์ลงไลน์</button></div>
+<div class="row3"><button class="btn sec" id="edBtn">✏ แก้ไข</button><button class="btn sec" id="cp">📋 คัดลอก</button><button class="btn line" id="sh">💬 แชร์ลงไลน์</button></div>
+<div id="edMsg" class="msg"></div>
+<div id="edWrap" class="edbox" style="display:none">
+<div class="seg" id="edSeg"><button type="button" data-m="duty" class="on">แก้ไขเวรประจำวัน</button><button type="button" data-m="ppl">แก้ไข ยศ ชื่อ-สกุล เบอร์โทร</button></div>
+<div id="edBox" style="display:none"><div class="sub" id="edT" style="margin-top:0"></div><div id="edRows"></div><div id="edErr" class="msg"></div>
+<div class="row2"><button class="btn sec" id="edCancel" type="button">ยกเลิก</button><button class="btn" id="edSave" type="button">💾 บันทึก</button></div></div>
+<div id="pBox" style="display:none">
+<div class="warn" style="margin:0 0 10px">แก้เบอร์โทร มีผลกับทุกวันทันที · แก้ชื่อ จะ<b>ไม่</b>เปลี่ยนชื่อในเวรที่จัดไว้แล้ว (เวรเก่าจะไม่มีเบอร์ในประกาศ)</div>
+<input type="text" id="pQ" autocomplete="off" placeholder="🔍 ค้นหาชื่อ / เบอร์ / ตำแหน่ง">
+<div class="sub" id="pCnt" style="margin:10px 0 0"></div>
+<button class="btn sec" id="pAdd" type="button" style="margin-top:8px;min-height:48px">＋ เพิ่มบุคคล</button>
+<div id="pRows"></div><div id="pErr" class="msg"></div>
+<div class="row2"><button class="btn sec" id="pCancel" type="button">ยกเลิก</button><button class="btn" id="pSave" type="button">💾 บันทึกรายชื่อ</button></div></div>
+</div>
 <div class="sub">เลือกหน้าที่เพิ่มเติมที่ไม่อยู่ในรายงานปกติ</div>
 <label class="ck all" id="ckAllL"><input type="checkbox" id="ckAll"> เพิ่มรายงานทั้งหมด (ทุกหน้าที่เพิ่มเติม)</label>
 <div id="extras" class="xg"></div>
 </div>
+</div>
+<div class="pg" id="p-roster" style="display:none">
 <div class="card rd" id="rc">
 <button class="fold" id="fold" type="button"><span>🗂 จัดเวร / แก้ไขเวร</span><span class="chev">›</span></button>
 <div id="msg" class="msg"></div>
 <div id="rb" style="display:none">
-<div class="tabs"><button class="tab on" id="mAll">🗂 เริ่มจัด (จัดทั้งหมด)</button><button class="tab" id="mOne">✏ แก้ไขเฉพาะจุด</button></div>
 <h2 id="ttl">กำหนดห้วงวันที่</h2>
-<div class="g" id="oneRow" style="display:none;margin-bottom:10px"><div><label>หน้าที่ที่ต้องการแก้ไข</label><select id="ed"></select></div></div>
-<div class="g g2"><div><label id="d1l">วันเริ่ม</label><input id="d1" type="number" inputmode="numeric" min="1" max="31" placeholder="เช่น 16"></div><div><label id="d2l">วันสิ้นสุด</label><label class="ck" id="ckRL" style="display:none"><input type="checkbox" id="ckR"> ถึงวันที่</label><input id="d2" type="number" inputmode="numeric" min="1" max="31" placeholder="เช่น 31" style="margin-top:0"></div></div>
-<div class="g g2" style="margin-top:10px"><div><label>เดือน</label><select id="mo"></select></div><div><label>พ.ศ.</label><input id="yr" type="number" inputmode="numeric"></div></div>
+<div class="g g2"><div><label id="d1l">วันเริ่ม</label><select id="d1"></select></div><div><label id="d2l">วันสิ้นสุด</label><select id="d2"></select></div></div>
+<div class="g g2" style="margin-top:10px"><div><label>เดือน</label><select id="mo"></select></div><div><label>พ.ศ.</label><select id="yr"></select></div></div>
 <div class="warn" id="wAll">⚠ โหมดนี้ <b>จัดใหม่ทุกหน้าที่</b>พร้อมกัน ถ้าเปลี่ยนห้วงวันที่ ต้องตรวจ “เริ่มที่” และลำดับของ<b>ทุกหน้าที่</b>ให้ตรงกับห้วงใหม่ ไม่เช่นนั้นตารางจะคลาดเคลื่อน · ถ้าห้วงนั้นมีข้อมูลในชีทแล้ว ระบบจะปิดตารางไว้ และเมื่อเปิดแก้ไข จะดึงลำดับจากวันเริ่มเป็นลำดับแรก ไล่ไปจนครบรอบ (ไม่วนซ้ำ)</div>
 <div id="plan"></div>
 <div class="bar" id="bar" style="display:none"><small id="sum"></small><button class="btn" id="save" disabled>💾 บันทึก</button></div>
 </div>
 </div>
+</div>
 
-<p class="ver">LPDC · ระบบจัดเวร v.7</p>
+<div class="pg" id="p-leave" style="display:none">
+<div class="card"><h2>🏖 ผู้ลาประจำวัน</h2>
+<label>ดูวันที่</label><input type="date" id="lvView">
+<div id="lvToday"></div>
+<div class="row2"><button class="btn sec" id="lvCp">📋 คัดลอก</button><button class="btn line" id="lvSh">💬 แชร์ลงไลน์</button></div>
+</div>
+<div class="card"><h2>บันทึกการลา</h2>
+<label>ชื่อผู้ลา</label>
+<div class="cb" id="lvCb"><div class="cbi"><input type="text" id="lvN" autocomplete="off" placeholder="พิมพ์ค้นหา / เลือกชื่อ"></div><ul class="sug" id="lvSug"></ul></div>
+<div class="g g2" style="margin-top:10px"><div><label>จากวันที่</label><input type="date" id="lvS"></div><div><label>ถึงวันที่</label><input type="date" id="lvE"></div></div>
+<div class="g" style="margin-top:10px"><div><label>ประเภท</label><select id="lvT"><option>ลาพักผ่อน</option><option>ลาป่วย</option><option>ลากิจ</option><option>ไปราชการ</option></select></div><div><label>หมายเหตุ (ถ้ามี)</label><input type="text" id="lvNote" autocomplete="off"></div></div>
+<div style="height:12px"></div><button class="btn" id="lvAdd">＋ บันทึกการลา</button><div id="lvMsg" class="msg"></div>
+</div>
+<div class="card"><h2>รายการลา</h2><div id="lvList"></div></div>
+</div>
+
+<div class="pg" id="p-task" style="display:none">
+<div class="card"><h2>📌 ภารกิจประจำวัน</h2>
+<label>วันที่</label><input type="date" id="tkD">
+<div id="tkList"></div>
+<div class="row2"><button class="btn sec" id="tkCp">📋 คัดลอก</button><button class="btn line" id="tkSh">💬 แชร์ลงไลน์</button></div>
+</div>
+<div class="card" id="tkForm"><h2 id="tkFT">เพิ่มภารกิจ</h2>
+<label>วันที่</label><input type="date" id="tkAD">
+<div class="g g2" style="margin-top:10px"><div><label>เวลา</label><input type="time" id="tkT"></div><div><label>&nbsp;</label><button class="btn sec" id="tkNow" style="min-height:48px;padding:8px;font-size:15px">เวลาปัจจุบัน</button></div></div>
+<label style="margin-top:12px">หมวดภารกิจ (แตะเพื่อเลือก)</label>
+<div class="cats" id="tkCat"></div>
+<label style="margin-top:12px">รายละเอียดย่อ</label><input type="text" id="tkX" autocomplete="off" placeholder="เช่น ประจำเดือน ณ ห้องประชุม">
+<div class="warn" id="tkW" style="display:none">เปลี่ยนวัน/เวลาแล้วบันทึก ข้อความจะแสดงวันเวลาใหม่ และต่อท้ายว่า (เดิมวันที่ … เวลา …) ให้อัตโนมัติ</div>
+<div style="height:12px"></div><button class="btn" id="tkAdd">＋ เพิ่มภารกิจ</button><button class="btn sec" id="tkCancel" style="display:none;margin-top:8px">ยกเลิกการแก้ไข</button><div id="tkMsg" class="msg"></div>
+</div>
+</div>
+
+<div id="pw" class="pwo" style="display:none"><div class="pwb"><h2 style="margin:0 0 6px;font-size:18px">🔒 ใส่รหัสผ่าน</h2><div id="pwT" class="hint" style="margin:0 0 12px"></div>
+<input type="password" inputmode="numeric" autocomplete="off" id="pwI" placeholder="รหัสผ่าน"><div id="pwE" class="msg bad" style="margin-top:10px"></div>
+<div class="row2"><button class="btn sec" id="pwC" type="button">ยกเลิก</button><button class="btn" id="pwO" type="button">ตกลง</button></div></div></div>
+<p class="ver">LPDC · ระบบจัดเวร v.14</p>
 </div>
 
 <script>
 /* ===== ใส่ URL เว็บแอป (Apps Script ลงท้าย /exec) ที่นี่ ===== */
-var WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbwBNJzqmGp4el1ic3bTgRa8WbT6uMciT0PqIM0FJ3NSCvEbVHElRZjBAA8Jt0Mq7pEN/exec';
+var WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbzftOsW7zQPeKfTngi-Jr4BRWzkZL8DbXFtKzymAH0CmGfiYFenw1_7HtFlotMJMQbopw/exec';
 /* ============================================================ */
+var PASS = '5559', UNL = false; /* รหัสผ่านสำหรับ จัดเวรเป็นห้วง / แก้ไขรายชื่อ (เปลี่ยนได้ที่นี่) */
 var LS = 'roster_ext1', CFG = {}, D = { people: [], duties: [], days: {} };
 try { CFG = JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) {}
 var MON = ['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม'];
@@ -133,11 +210,21 @@ function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&
 function norm(s) { return String(s || '').replace(/\s+/g, ' ').trim(); }
 function sv(k) { var p = k.split('/').map(Number); return p[2] * 10000 + p[1] * 100 + p[0]; }
 function keep() { try { localStorage.setItem(LS, JSON.stringify(CFG)); } catch (e) {} }
-function show(t, bad) { var m = $('#msg'); m.textContent = t; m.className = 'msg ' + (bad ? 'bad' : 'ok'); m.style.display = 'block'; }
+var PWCB = null;
+function askPass(why, cb) {
+  if (UNL) return cb();
+  PWCB = cb; $('#pwT').textContent = why; $('#pwI').value = ''; $('#pwE').style.display = 'none'; $('#pw').style.display = 'flex'; setTimeout(function () { $('#pwI').focus(); }, 50);
+}
+function pwOk() { if ($('#pwI').value === PASS) { UNL = true; $('#pw').style.display = 'none'; var f = PWCB; PWCB = null; if (f) f(); } else { $('#pwE').textContent = 'รหัสผ่านไม่ถูกต้อง'; $('#pwE').style.display = 'block'; $('#pwI').value = ''; $('#pwI').focus(); } }
+$('#pwO').onclick = pwOk; $('#pwC').onclick = function () { PWCB = null; $('#pw').style.display = 'none'; };
+$('#pwI').addEventListener('keydown', function (e) { if (e.key === 'Enter') pwOk(); });
+function show(t, bad, id) { var m = $(id || '#msg'); m.textContent = t; m.className = 'msg ' + (bad ? 'bad' : 'ok'); m.style.display = 'block'; }
 function dup(g) { return g.map(function (x) { return x.slice(); }); }
 var now = new Date();
 $('#mo').innerHTML = MON.map(function (m, i) { return '<option value="' + (i + 1) + '">' + m + '</option>'; }).join('');
-$('#mo').value = now.getMonth() + 1; $('#yr').value = now.getFullYear() + 543;
+$('#mo').value = now.getMonth() + 1; var BE = now.getFullYear() + 543;
+$('#d1').innerHTML = $('#d2').innerHTML = '<option value="">เลือก</option>' + Array.apply(null, Array(31)).map(function (_, i) { return '<option>' + (i + 1) + '</option>'; }).join('');
+$('#yr').innerHTML = [BE - 1, BE, BE + 1, BE + 2].map(function (y) { return '<option>' + y + '</option>'; }).join(''); $('#yr').value = BE;
 
 /* ---------- API (ไม่ใช้โทเค่น) ---------- */
 async function api(body) {
@@ -151,9 +238,8 @@ async function load() {
   if (WEB_APP_URL.indexOf('/exec') < 0 || WEB_APP_URL.indexOf('ใส่รหัส') >= 0) { $('#st').className = 'bad'; $('#st').textContent = '⚠ ยังไม่ได้ใส่ WEB_APP_URL ในโค้ด (ดูบรรทัดบนสุดของ <script>)'; return; }
   $('#st').textContent = 'กำลังโหลด…';
   try {
-    D = (await api()).data; CFG.plan = CFG.plan || {}; keep();
-    $('#ed').innerHTML = D.duties.map(function (d) { return '<option>' + esc(d) + '</option>'; }).join('');
-    prefill(); render(); drawAnn();
+    D = (await api()).data; D.leaves = D.leaves || []; D.tasks = D.tasks || []; CFG.plan = CFG.plan || {}; keep();
+    prefill(); render(); drawAnn(); drawLeave(); drawTask();
     $('#st').textContent = '● เชื่อมต่อแล้ว · ' + D.duties.length + ' หน้าที่ · ' + Object.keys(D.days).length + ' วัน';
   } catch (e) { $('#st').className = 'bad'; $('#st').textContent = '⚠ เชื่อมต่อไม่สำเร็จ: ' + e.message; }
 }
@@ -163,7 +249,7 @@ $('#reload').onclick = load;
 
 /* ---------- ห้วงวันที่ + ดึงลำดับเดิม ---------- */
 function R() {
-  var d1 = +$('#d1').value, d2 = (MODE === 'one' && !$('#ckR').checked) ? +$('#d1').value : +$('#d2').value, mo = +$('#mo').value, yr = +$('#yr').value, keys = [], ok = d1 >= 1 && d2 >= d1 && d2 <= 31 && yr > 2500;
+  var d1 = +$('#d1').value, d2 = +$('#d2').value, mo = +$('#mo').value, yr = +$('#yr').value, keys = [], ok = d1 >= 1 && d2 >= d1 && d2 <= 31 && yr > 2500;
   if (ok) { for (var d = d1; d <= d2; d++) { if (new Date(yr - 543, mo - 1, d).getMonth() !== mo - 1) break; keys.push(d + '/' + mo + '/' + yr); } if (!keys.length) ok = false; }
   return { d1: d1, d2: d2, mo: mo, yr: yr, ok: ok, keys: keys };
 }
@@ -177,9 +263,9 @@ function derive(duty, r) {
   }
   return g;
 }
-function single() { return MODE === 'one' && !$('#ckR').checked; }
+function single() { return false; }
 function prefill() {
-  var r = R(), list = MODE === 'one' ? [$('#ed').value] : D.duties; W = {};
+  var r = R(), list = D.duties; W = {};
   list.forEach(function (d) {
     if (!d) return;
     var g = r.ok ? derive(d, r) : [], w = { start: 1, slots: [[], [], [], [], [], [], []] };
@@ -193,13 +279,7 @@ function reset() { OPEN = false; OP = {}; AD = {}; prefill(); render(); }
 
 /* ---------- วาดตารางจัดเวร (การ์ดต่อหน้าที่) ---------- */
 function render() {
-  var r = R(), box = $('#plan'), one = MODE === 'one';
-  $('#mAll').className = 'tab' + (one ? '' : ' on'); $('#mOne').className = 'tab' + (one ? ' on' : '');
-  $('#oneRow').style.display = one ? 'grid' : 'none';
-  var rg2 = one && $('#ckR').checked; $('#d1l').textContent = one ? 'วันที่ (แก้ไขวันเดียว)' : 'วันเริ่ม'; $('#d2l').style.display = one ? 'none' : 'block'; $('#ckRL').style.display = one ? 'flex' : 'none'; $('#d2').style.display = (!one || rg2) ? 'block' : 'none';
-  $('#d2').style.marginTop = one ? '8px' : '0'; $('#wAll').style.display = one ? 'none' : 'block';
-  $('#ttl').textContent = one ? 'แก้ไขทีละหน้าที่ · กำหนดห้วงวันที่' : 'กำหนดห้วงวันที่';
-  $('#save').textContent = one ? '💾 บันทึกเฉพาะหน้าที่นี้' : '💾 บันทึก';
+  var r = R(), box = $('#plan'), one = false;
   $('#bar').style.display = 'none';
   if (!D.duties.length) return;
   if (!r.ok) { box.innerHTML = '<div class="empty">กรอกห้วงวันที่ (วันเริ่ม – วันสิ้นสุด) ก่อน<br>จึงจะแสดงตารางจัดเวร</div>'; return; }
@@ -253,12 +333,7 @@ $('#plan').addEventListener('keydown', function (e) {
 });
 $('#plan').addEventListener('toggle', function (e) { if (e.target.dataset && e.target.dataset.i !== undefined) OP[e.target.dataset.i] = e.target.open; }, true);
 
-var tm; function later() { clearTimeout(tm); tm = setTimeout(reset, 300); }
-['d1', 'd2', 'yr'].forEach(function (id) { $('#' + id).addEventListener('input', later); });
-$('#ckR').onchange = reset; $('#mo').onchange = reset; $('#ed').onchange = reset;
-$('#mAll').onclick = function () { MODE = 'all'; reset(); };
-$('#mOne').onclick = function () { MODE = 'one'; reset(); };
-
+['d1', 'd2', 'yr', 'mo'].forEach(function (id) { $('#' + id).onchange = reset; });
 /* ---------- หมุนเวียน + บันทึก ---------- */
 function startPos(w) { /* ลำดับเริ่มที่ ชี้ไปยังลำดับที่มีคน (ข้ามช่องว่าง) */
   for (var k = 0; k < 7; k++) { var j = (w.start - 1 + k) % 7; if (w.slots[j].length) { var c = 0; for (var q = 0; q < j; q++) if (w.slots[q].length) c++; return c + 1; } }
@@ -273,6 +348,7 @@ function rotate(groups, d1, d2, mo, yr, start) {
   return out;
 }
 $('#save').onclick = async function () {
+  if (!UNL) return askPass('ต้องใส่รหัสผ่านก่อนบันทึกเวร', function () {});
   var r = R(), one = MODE === 'one'; if (!r.ok) return show('ห้วงวันที่ไม่ถูกต้อง', 1);
   var map = {}, over = 0, nd = {};
   Object.keys(W).forEach(function (d) {
@@ -303,19 +379,20 @@ function drawAnn() {
   $('#ad').innerHTML = ks.map(function (k) { return '<option>' + k + '</option>'; }).join('');
   $('#ad').value = ks.indexOf(v) >= 0 ? v : (ks.indexOf(tk) >= 0 ? tk : ks[0] || '');
   $('#extras').innerHTML = extras().map(function (d, i) { return '<label class="ck"><input type="checkbox" data-d="' + i + '"' + (CFG.pick[d] ? ' checked' : '') + '> ' + esc(d) + '</label>'; }).join('');
-  syncAll(); mkAnn();
+  syncAll(); mkAnn(); if (ED) { edSync(); edDraw(); }
 }
 function syncAll() { var ex = extras(); $('#ckAll').checked = ex.length > 0 && ex.every(function (d) { return CFG.pick[d]; }); }
-$('#ckAll').onchange = function () { var on = this.checked; extras().forEach(function (d) { CFG.pick[d] = on; }); keep(); drawAnn(); };
-$('#extras').addEventListener('change', function (e) { var d = extras()[e.target.dataset.d]; CFG.pick[d] = e.target.checked; keep(); syncAll(); mkAnn(); });
+$('#ckAll').onchange = function () { var on = this.checked; extras().forEach(function (d) { CFG.pick[d] = on; }); keep(); drawAnn(); if (on && !ED && extras().some(function (d) { return !edNames($('#ad').value, d).length; })) edOpen(); };
+$('#extras').addEventListener('change', function (e) { var d = extras()[e.target.dataset.d]; CFG.pick[d] = e.target.checked; keep(); syncAll(); mkAnn(); if (ED) { edSync(); edDraw(); } else if (e.target.checked && !edNames($('#ad').value, d).length) edOpen(); });
 function thaiDate(k) { var p = k.split('/').map(Number), dt = new Date(p[2] - 543, p[1] - 1, p[0]); return 'วัน' + WD[dt.getDay()] + 'ที่ ' + p[0] + ' ' + MON[p[1] - 1] + ' ' + p[2]; }
 function mkAnn() {
   var k = $('#ad').value; if (!k) { $('#ann').value = ''; return; }
   var day = D.days[k] || {}, out = [];
   D.duties.forEach(function (d) {
-    if (!day[d] || (CORE.indexOf(d) < 0 && !CFG.pick[d])) return;
+    var v = (ED && ED.k === k && ED.cur[d]) ? ED.cur[d].join('\n') : (day[d] || '');
+    if (!v || (CORE.indexOf(d) < 0 && !CFG.pick[d])) return;
     var l = ['🚓 ' + d];
-    day[d].split('\n').forEach(function (n) {
+    v.split('\n').forEach(function (n) {
       var p = D.people.filter(function (x) { return norm(x.n) === norm(n); })[0];
       l.push('👮 ' + n); if (p && p.p) l.push('📞 ' + p.p.replace(/\s+/g, ''));
     });
@@ -323,7 +400,116 @@ function mkAnn() {
   });
   $('#ann').value = 'เรียน ผู้บังคับบัญชา\n\nสภ.ลำปลายมาศ ขอแจ้งรายชื่อผู้ปฏิบัติหน้าที่\n' + thaiDate(k) + '\n\n' + out.join('\n\n') + '\n\nศูนย์วิทยุ 044-661211\nมือถือ 098-1039707\nจึงเรียนมาเพื่อโปรดทราบ';
 }
-$('#ad').onchange = mkAnn;
+$('#ad').onchange = function () { mkAnn(); if (ED) edOpen(); };
+
+/* ---------- แก้ไขเวรรายวัน (หน้าประกาศ) ---------- */
+var ED = null;
+function shownDuties(k) { var day = D.days[k] || {}; return D.duties.filter(function (d) { return CORE.indexOf(d) >= 0 ? !!day[d] : !!CFG.pick[d]; }); }
+function edNames(k, d) { return String((D.days[k] || {})[d] || '').split('\n').map(norm).filter(Boolean); }
+function edSync() {
+  if (!ED) return; var cur = {};
+  ED.list = shownDuties(ED.k);
+  ED.list.forEach(function (d) { if (!ED.orig[d]) ED.orig[d] = edNames(ED.k, d); cur[d] = ED.cur[d] || ED.orig[d].slice(); });
+  ED.cur = cur;
+}
+function segSet(m) { document.querySelectorAll('#edSeg button').forEach(function (b) { b.classList.toggle('on', b.dataset.m === m); }); $('#pBox').style.display = m === 'ppl' ? 'block' : 'none'; }
+function edOpen() { var k = $('#ad').value; if (!k) return; PP = null; ED = { k: k, cur: {}, orig: {}, add: {}, list: [] }; edSync(); $('#edMsg').style.display = 'none'; $('#edErr').style.display = 'none'; $('#edWrap').style.display = 'block'; segSet('duty'); edDraw(); }
+function wrapClose() { ED = null; PP = null; edDraw(); $('#edWrap').style.display = 'none'; }
+function edSug(i, q) {
+  var used = ED.cur[ED.list[i]], tk = norm(q).toLowerCase().split(' ').filter(Boolean);
+  var l = D.people.map(function (p, x) { return [p, x]; }).filter(function (a) { var n = a[0].n.toLowerCase(); return used.indexOf(a[0].n) < 0 && tk.every(function (t) { return n.indexOf(t) >= 0; }); });
+  return l.length ? l.map(function (a) { return '<li data-p="' + a[1] + '">' + esc(a[0].n) + (a[0].t ? '<small>' + esc(a[0].t) + '</small>' : '') + '</li>'; }).join('') : '<li class="no">ไม่พบรายชื่อ</li>';
+}
+function edDraw() {
+  mkAnn();
+  if (!ED) { $('#edBox').style.display = 'none'; return; }
+  $('#edBox').style.display = 'block'; $('#edT').textContent = '✏ แก้ไข · ' + thaiDate(ED.k);
+  $('#edRows').innerHTML = ED.list.length ? ED.list.map(function (d, i) {
+    var g = ED.cur[d], showCb = !g.length || ED.add[d];
+    return '<div class="er"><div class="en">' + esc(d) + '</div><div>' + g.map(function (n, k) {
+      return '<div class="crow"><div class="chip" data-i="' + i + '" data-k="' + k + '">' + esc(n) + '</div>' + (k === g.length - 1 && !showCb ? '<button type="button" class="addb" data-i="' + i + '" title="เพิ่มคน">＋</button>' : '') + '</div>';
+    }).join('') + (showCb ? '<div class="cb" data-i="' + i + '"><div class="cbi"><input type="text" autocomplete="off" placeholder="พิมพ์ค้นหา / เลือกชื่อ">' + (g.length ? '<button type="button" class="cbx" title="ปิด">✕</button>' : '') + '</div><ul class="sug">' + edSug(i, '') + '</ul></div>' : '') + '</div></div>';
+  }).join('') : '<div class="empty">ไม่มีหน้าที่ในวันนี้</div>';
+}
+function edPick(i, name) { var d = ED.list[i], g = ED.cur[d]; if (g.indexOf(name) < 0) g.push(name); delete ED.add[d]; edDraw(); }
+$('#edBtn').onclick = function () { if ($('#edWrap').style.display !== 'none') wrapClose(); else if ($('#ad').value) edOpen(); else { $('#edWrap').style.display = 'block'; segSet('duty'); } };
+$('#edCancel').onclick = wrapClose; $('#pCancel').onclick = wrapClose;
+$('#edSeg').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; if (b.dataset.m === 'ppl') askPass('ต้องใส่รหัสผ่านก่อนแก้ไขรายชื่อตำรวจ', pOpen); else if ($('#ad').value) edOpen(); else segSet('duty'); });
+(function () {
+  var b = $('#edRows');
+  b.addEventListener('click', function (e) {
+    var a = e.target.closest('.addb'), c = e.target.closest('.chip'), x = e.target.closest('.cbx'), li = e.target.closest('.sug li[data-p]');
+    if (a) { ED.add[ED.list[+a.dataset.i]] = true; edDraw(); var ip = b.querySelector('.cb input'); if (ip) ip.focus(); }
+    else if (x) { delete ED.add[ED.list[+x.closest('.cb').dataset.i]]; edDraw(); }
+    else if (li) edPick(+li.closest('.cb').dataset.i, D.people[+li.dataset.p].n);
+    else if (c) { ED.cur[ED.list[+c.dataset.i]].splice(+c.dataset.k, 1); edDraw(); }
+  });
+  b.addEventListener('focusin', function (e) { var c = e.target.closest && e.target.closest('.cb'); if (c) c.classList.add('open'); });
+  b.addEventListener('focusout', function (e) { var c = e.target.closest && e.target.closest('.cb'); if (c) c.classList.remove('open'); });
+  b.addEventListener('mousedown', function (e) { if (e.target.closest && e.target.closest('.sug')) e.preventDefault(); });
+  b.addEventListener('input', function (e) { var c = e.target.closest && e.target.closest('.cb'); if (c && e.target.tagName === 'INPUT') c.querySelector('.sug').innerHTML = edSug(+c.dataset.i, e.target.value); });
+  b.addEventListener('keydown', function (e) {
+    var c = e.target.closest && e.target.closest('.cb'); if (!c) return;
+    if (e.key === 'Enter') { e.preventDefault(); var li = c.querySelector('.sug li[data-p]'); if (li) edPick(+c.dataset.i, D.people[+li.dataset.p].n); }
+    else if (e.key === 'Escape') { delete ED.add[ED.list[+c.dataset.i]]; edDraw(); }
+  });
+})();
+$('#edSave').onclick = async function () {
+  if (!ED) return; var map = {}, bad = '';
+  ED.list.forEach(function (d) { var c = ED.cur[d]; if (c.join('\n') === ED.orig[d].join('\n')) return; if (!c.length) bad = d; map[d] = [[ED.k, c.join('\n')]]; });
+  if (bad) return show('“' + bad + '” ไม่มีชื่อ — ต้องมีอย่างน้อย 1 คน', 1, '#edErr');
+  var n = Object.keys(map).length, k = ED.k; if (!n) return show('ยังไม่ได้แก้ไขอะไร', 1, '#edErr');
+  var b = this; b.disabled = true; b.textContent = 'กำลังบันทึก…';
+  try {
+    await api({ action: 'save', duties: map }); ED = null;
+    await load(); wrapClose(); show('บันทึกเรียบร้อย — แก้ไข ' + n + ' หน้าที่ · ' + thaiDate(k), 0, '#edMsg');
+  } catch (e) { show('บันทึกไม่สำเร็จ: ' + e.message, 1, '#edErr'); }
+  b.disabled = false; b.textContent = '💾 บันทึก';
+};
+
+/* ---------- แก้ไข ยศ ชื่อ-สกุล เบอร์โทร ---------- */
+var PP = null;
+function pOpen() {
+  ED = null; edDraw(); var arr = D.people.map(function (x) { return [x.n, x.t || '', x.p || '']; });
+  PP = { orig: JSON.stringify(arr), list: arr.map(function (a, i) { return { n: a[0], t: a[1], p: a[2], o: i }; }) };
+  $('#pQ').value = ''; $('#pErr').style.display = 'none'; $('#edMsg').style.display = 'none'; segSet('ppl'); pDraw();
+}
+function pDraw() {
+  if (!PP) return; var tk = norm($('#pQ').value).toLowerCase().split(' ').filter(Boolean), h = '', c = 0;
+  PP.list.forEach(function (p, i) {
+    var s = (p.n + ' ' + p.t + ' ' + p.p).toLowerCase(); if (!tk.every(function (t) { return s.indexOf(t) >= 0; })) return; c++;
+    h += '<div class="pr"><div class="prh"><input type="text" autocomplete="off" data-i="' + i + '" data-f="n" value="' + esc(p.n) + '" placeholder="ยศ ชื่อ-สกุล"><button type="button" class="itx" data-pd="' + i + '" title="ลบ">✕</button></div>' +
+      '<div class="g g2" style="margin-top:8px"><input type="text" inputmode="tel" autocomplete="off" data-i="' + i + '" data-f="p" value="' + esc(p.p) + '" placeholder="เบอร์โทร"><input type="text" autocomplete="off" data-i="' + i + '" data-f="t" value="' + esc(p.t) + '" placeholder="ตำแหน่ง (ถ้ามี)"></div></div>';
+  });
+  $('#pRows').innerHTML = h || '<div class="empty">ไม่พบรายชื่อ</div>'; $('#pCnt').textContent = PP.list.length + ' คน' + (tk.length ? ' · พบ ' + c : '');
+}
+$('#pQ').addEventListener('input', pDraw);
+$('#pAdd').onclick = function () { if (!PP) return; PP.list.unshift({ n: '', t: '', p: '', o: -1 }); $('#pQ').value = ''; pDraw(); var ip = $('#pRows input'); if (ip) ip.focus(); };
+$('#pRows').addEventListener('input', function (e) { var t = e.target; if (PP && t.dataset && t.dataset.f) PP.list[+t.dataset.i][t.dataset.f] = t.value; });
+$('#pRows').addEventListener('click', function (e) { var b = e.target.closest('[data-pd]'); if (b && PP) { PP.list.splice(+b.dataset.pd, 1); pDraw(); } });
+$('#pSave').onclick = async function () {
+  if (!UNL) return askPass('ต้องใส่รหัสผ่านก่อนบันทึกรายชื่อ', function () {}); if (!PP) return; var o = JSON.parse(PP.orig), out = [], seen = {}, err = '';
+  PP.list.forEach(function (p) {
+    var n = norm(p.n), t = norm(p.t), ph = String(p.p || '').trim(); if (!n && !t && !ph) return;
+    if (!n) { err = 'มีแถวที่ยังไม่ได้ใส่ชื่อ'; return; }
+    if (p.o >= 0) { var q = o[p.o]; if (norm(q[0]) === n) n = q[0]; if (norm(q[1]) === t) t = q[1]; }
+    var kk = norm(n).toLowerCase(); if (seen[kk]) { err = 'ชื่อซ้ำ: ' + n; return; } seen[kk] = 1;
+    out.push({ n: n, t: t, p: ph, o: p.o });
+  });
+  if (err) return show(err, 1, '#pErr'); if (!out.length) return show('ต้องมีรายชื่ออย่างน้อย 1 คน', 1, '#pErr');
+  var kept = {}, add = 0, chg = 0;
+  out.forEach(function (p) { if (p.o < 0) { add++; return; } kept[p.o] = 1; var q = o[p.o]; if (q[0] !== p.n || q[1] !== p.t || q[2] !== p.p) chg++; });
+  var rm = o.length - Object.keys(kept).length; if (!add && !chg && !rm) return show('ยังไม่ได้แก้ไขอะไร', 1, '#pErr');
+  if (!confirm('บันทึกรายชื่อ ' + out.length + ' คน\nเพิ่ม ' + add + ' · แก้ไข ' + chg + ' · ลบ ' + rm + (rm ? '\n⚠ คนที่ถูกลบจะหายจากรายชื่อในชีท' : '') + '\nดำเนินการต่อ?')) return;
+  var b = this; b.disabled = true; b.textContent = 'กำลังบันทึก…';
+  try {
+    var fresh = JSON.stringify((await api()).data.people.map(function (x) { return [x.n, x.t || '', x.p || '']; }));
+    if (fresh !== PP.orig) throw new Error('รายชื่อในชีทเปลี่ยนไปแล้ว — กด ↻ โหลดใหม่ แล้วแก้อีกครั้ง');
+    await api({ action: 'savePeople', people: out.map(function (p) { return { n: p.n, t: p.t, p: p.p }; }) });
+    PP = null; await load(); wrapClose(); show('บันทึกรายชื่อเรียบร้อย — ' + out.length + ' คน', 0, '#edMsg');
+  } catch (e) { show('บันทึกไม่สำเร็จ: ' + e.message, 1, '#pErr'); }
+  b.disabled = false; b.textContent = '💾 บันทึกรายชื่อ';
+};
 function flash(b, t, o) { b.textContent = t; setTimeout(function () { b.textContent = o; }, 1600); }
 $('#cp').onclick = function () {
   var b = this, tx = $('#ann').value, done = function () { flash(b, '✔ คัดลอกแล้ว', '📋 คัดลอก'); };
@@ -331,5 +517,125 @@ $('#cp').onclick = function () {
   else { $('#ann').select(); document.execCommand('copy'); done(); }
 };
 $('#sh').onclick = function () { window.open('https://line.me/R/msg/text/?' + encodeURIComponent($('#ann').value), '_blank'); };
+
+/* ---------- แท็บ ---------- */
+function goTab(p) {
+  ['ann', 'roster', 'leave', 'task'].forEach(function (k) { $('#p-' + k).style.display = k === p ? 'block' : 'none'; });
+  document.querySelectorAll('.nv').forEach(function (b) { b.classList.toggle('on', b.dataset.p === p); });
+  window.scrollTo(0, 0);
+}
+$('#nav').addEventListener('click', function (e) { var b = e.target.closest('.nv'); if (!b) return; if (b.dataset.p === 'roster') askPass('ต้องใส่รหัสผ่านก่อนจัดเวรเป็นห้วง', function () { goTab('roster'); }); else goTab(b.dataset.p); });
+setFold(true);
+
+/* ---------- ตัวช่วยวันที่/ไลน์ ---------- */
+function pad(n) { return (n < 10 ? '0' : '') + n; }
+function todayIso() { var t = new Date(); return t.getFullYear() + '-' + pad(t.getMonth() + 1) + '-' + pad(t.getDate()); }
+function nowKey() { var t = new Date(); return t.getDate() + '/' + (t.getMonth() + 1) + '/' + (t.getFullYear() + 543); }
+function isoKey(v) { if (!v) return ''; var p = v.split('-'); return (+p[2]) + '/' + (+p[1]) + '/' + (+p[0] + 543); }
+function keyIso(k) { var p = k.split('/').map(Number); return (p[2] - 543) + '-' + pad(p[1]) + '-' + pad(p[0]); }
+function keyDate(k) { var p = k.split('/').map(Number); return new Date(p[2] - 543, p[1] - 1, p[0]); }
+function copyTxt(b, tx) {
+  var o = b.textContent, done = function () { b.textContent = '✔ คัดลอกแล้ว'; setTimeout(function () { b.textContent = o; }, 1600); };
+  var fb = function () { var ta = document.createElement('textarea'); ta.value = tx; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(ta); done(); };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(tx).then(done, fb); else fb();
+}
+function lineShare(tx) { window.open('https://line.me/R/msg/text/?' + encodeURIComponent(tx), '_blank'); }
+async function act(body, msgId, okText, after) {
+  try { await api(body); await load(); show(okText, 0, msgId); if (after) after(); }
+  catch (e) { show('ไม่สำเร็จ: ' + e.message + (/action/.test(e.message) ? ' (ต้องอัปเดต code.gs แล้ว Deploy เวอร์ชันใหม่)' : ''), 1, msgId); }
+}
+
+/* ---------- ลา ---------- */
+$('#lvView').value = todayIso(); $('#lvS').value = todayIso(); $('#lvE').value = todayIso(); $('#tkD').value = todayIso();
+function lvOn(vk) { var v = sv(vk); return D.leaves.filter(function (l) { return sv(l.s) <= v && v <= sv(l.e); }).sort(function (a, b) { return sv(a.s) - sv(b.s) || String(a.n).localeCompare(String(b.n)); }); }
+function lvDays(l) { return Math.round((keyDate(l.e) - keyDate(l.s)) / 864e5) + 1; }
+function lvItem(l, del, now) {
+  return '<div class="it"><div class="m"><b>' + esc(l.n) + '</b><span class="pill' + (now ? ' now' : '') + '">' + esc(l.t) + '</span><small>' + esc(l.s) + (l.s === l.e ? '' : ' – ' + esc(l.e)) + ' · ' + lvDays(l) + ' วัน' + (l.note ? ' · ' + esc(l.note) : '') + '</small></div>' + (del ? '<button class="itx" data-del="lv" data-id="' + esc(l.id) + '">✕</button>' : '') + '</div>';
+}
+function lvText() {
+  var vk = isoKey($('#lvView').value) || nowKey(), on = lvOn(vk);
+  return '🏖 รายชื่อผู้ลา\n' + thaiDate(vk) + '\n\n' + (on.length ? on.map(function (l) { return '👮 ' + l.n + '\n    (' + l.t + ' ' + l.s + (l.s === l.e ? '' : ' – ' + l.e) + ')'; }).join('\n\n') : 'ไม่มีผู้ลา');
+}
+function drawLeave() {
+  var vk = isoKey($('#lvView').value) || nowKey(), on = lvOn(vk), tk = nowKey(), t = sv(tk);
+  $('#lvToday').innerHTML = on.length ? on.map(function (l) { return lvItem(l, false, true); }).join('') : '<div class="empty" style="margin-top:10px">ไม่มีผู้ลาในวันที่นี้</div>';
+  var all = D.leaves.slice().sort(function (a, b) { return sv(a.s) - sv(b.s) || sv(a.e) - sv(b.e) || String(a.n).localeCompare(String(b.n)); });
+  var cur = all.filter(function (l) { return sv(l.s) <= t && t <= sv(l.e); }), up = all.filter(function (l) { return sv(l.s) > t; }), ps = all.filter(function (l) { return sv(l.e) < t; }).reverse();
+  var h = '';
+  if (cur.length) h += '<div class="sec2">กำลังลาอยู่วันนี้ (' + cur.length + ')</div>' + cur.map(function (l) { return lvItem(l, true, true); }).join('');
+  if (up.length) h += '<div class="sec2">ลาล่วงหน้า (' + up.length + ')</div>' + up.map(function (l) { return lvItem(l, true); }).join('');
+  if (ps.length) h += '<details class="past"><summary>▸ ที่ผ่านมา (' + ps.length + ')</summary>' + ps.map(function (l) { return lvItem(l, true); }).join('') + '</details>';
+  $('#lvList').innerHTML = h || '<div class="empty">ยังไม่มีรายการลา</div>';
+}
+$('#lvView').onchange = drawLeave;
+$('#lvCp').onclick = function () { copyTxt(this, lvText()); };
+$('#lvSh').onclick = function () { lineShare(lvText()); };
+/* ช่องค้นหาชื่อผู้ลา */
+function lvSugDraw() {
+  var tk = norm($('#lvN').value).toLowerCase().split(' ').filter(Boolean);
+  var l = D.people.map(function (p, x) { return [p, x]; }).filter(function (a) { var n = a[0].n.toLowerCase(); return tk.every(function (t) { return n.indexOf(t) >= 0; }); });
+  $('#lvSug').innerHTML = l.length ? l.map(function (a) { return '<li data-p="' + a[1] + '">' + esc(a[0].n) + (a[0].t ? '<small>' + esc(a[0].t) + '</small>' : '') + '</li>'; }).join('') : '<li class="no">ไม่พบรายชื่อ</li>';
+}
+$('#lvN').addEventListener('focus', function () { $('#lvCb').classList.add('open'); lvSugDraw(); });
+$('#lvN').addEventListener('blur', function () { $('#lvCb').classList.remove('open'); });
+$('#lvN').addEventListener('input', lvSugDraw);
+$('#lvSug').addEventListener('mousedown', function (e) { e.preventDefault(); });
+$('#lvSug').addEventListener('click', function (e) { var li = e.target.closest('li[data-p]'); if (li) { $('#lvN').value = D.people[+li.dataset.p].n; $('#lvN').blur(); } });
+$('#lvS').onchange = function () { if (!$('#lvE').value || $('#lvE').value < this.value) $('#lvE').value = this.value; };
+$('#lvAdd').onclick = function () {
+  var n = norm($('#lvN').value), p = D.people.filter(function (x) { return norm(x.n) === n; })[0], s = isoKey($('#lvS').value), e = isoKey($('#lvE').value || $('#lvS').value);
+  if (!p) return show('กรุณาเลือกชื่อจากรายการ', 1, '#lvMsg');
+  if (!s || sv(e) < sv(s)) return show('วันที่ลาไม่ถูกต้อง', 1, '#lvMsg');
+  act({ action: 'addLeave', n: p.n, t: $('#lvT').value, s: s, e: e, note: norm($('#lvNote').value) }, '#lvMsg', 'บันทึกการลาเรียบร้อย', function () { $('#lvN').value = ''; $('#lvNote').value = ''; });
+};
+
+/* ---------- ภารกิจประจำวัน ---------- */
+var CATS = ['ประชุม', 'อบรม', 'ฝึก', 'ตรวจ', 'ตั้งจุดตรวจ/จุดสกัด', 'ตรวจค้น', 'รักษาความปลอดภัย', 'จราจร'], TKC = '', TKE = null;
+$('#tkCat').innerHTML = CATS.map(function (c) { return '<button type="button" class="cat" data-c="' + c + '">' + c + '</button>'; }).join('');
+function setCat(c) { TKC = c; document.querySelectorAll('.cat').forEach(function (b) { b.classList.toggle('on', b.dataset.c === c); }); }
+$('#tkCat').addEventListener('click', function (e) { var b = e.target.closest('.cat'); if (b) setCat(TKC === b.dataset.c ? '' : b.dataset.c); });
+function tmin(t) { var m = /^(\d{1,2}):(\d{2})/.exec(t || ''); return m ? (+m[1]) * 60 + (+m[2]) : 99999; }
+function tmTxt(t) { var m = /^(\d{1,2}):(\d{2})/.exec(t || ''); return m ? pad(+m[1]) + '.' + m[2] + ' น.' : 'ทั้งวัน'; }
+function tkDay() { var k = isoKey($('#tkD').value) || nowKey(); return { k: k, l: D.tasks.filter(function (x) { return x.d === k; }).sort(function (a, b) { return tmin(a.t) - tmin(b.t); }) }; }
+function tkOrig(x) { if (!x.od || (x.od === x.d && (x.ot || '') === (x.t || ''))) return ''; return 'เดิมวันที่ ' + x.od + (x.ot ? ' เวลา ' + tmTxt(x.ot) : ''); }
+function tkLine(x) { var o = tkOrig(x); return '⏰ ' + tmTxt(x.t) + ' ' + (x.c ? '[' + x.c + '] ' : '') + (x.x || '') + (o ? ' (' + o + ')' : ''); }
+function drawTask() {
+  var d = tkDay();
+  $('#tkList').innerHTML = d.l.length ? d.l.map(function (x) {
+    var o = tkOrig(x);
+    return '<div class="it col"><div class="tkh"><div class="tm">' + tmTxt(x.t) + '</div><span class="sp"></span><button class="itx ed" data-ed="' + esc(x.id) + '" title="แก้ไข/เลื่อน">✏</button><button class="itx" data-del="tk" data-id="' + esc(x.id) + '">✕</button></div><div class="m">' +
+      (x.c ? '<span class="bdg">' + esc(x.c) + '</span>' : '') + esc(x.x || '') + (o ? '<small class="old">(' + esc(o) + ')</small>' : '') + '</div></div>';
+  }).join('') : '<div class="empty" style="margin-top:10px">ยังไม่มีภารกิจในวันที่นี้</div>';
+}
+function tkText() { var d = tkDay(); return '📌 ภารกิจประจำวัน\n' + thaiDate(d.k) + '\n\n' + (d.l.length ? d.l.map(tkLine).join('\n') : 'ไม่มีภารกิจ'); }
+function tkReset() { TKE = null; setCat(''); $('#tkX').value = ''; $('#tkT').value = ''; $('#tkAD').value = $('#tkD').value; $('#tkFT').textContent = 'เพิ่มภารกิจ'; $('#tkAdd').textContent = '＋ เพิ่มภารกิจ'; $('#tkCancel').style.display = 'none'; $('#tkW').style.display = 'none'; }
+$('#tkD').onchange = function () { if (!TKE) $('#tkAD').value = this.value; drawTask(); };
+$('#tkAD').value = $('#tkD').value;
+$('#tkCp').onclick = function () { copyTxt(this, tkText()); };
+$('#tkSh').onclick = function () { lineShare(tkText()); };
+$('#tkNow').onclick = function () { var t = new Date(); $('#tkT').value = pad(t.getHours()) + ':' + pad(t.getMinutes()); };
+$('#tkCancel').onclick = tkReset;
+$('#tkList').addEventListener('click', function (e) {
+  var b = e.target.closest('[data-ed]'); if (!b) return;
+  var x = D.tasks.filter(function (k) { return k.id === b.dataset.ed; })[0]; if (!x) return;
+  TKE = x.id; $('#tkAD').value = keyIso(x.d); $('#tkT').value = x.t ? pad(+x.t.split(':')[0]) + ':' + x.t.split(':')[1] : ''; setCat(x.c || ''); $('#tkX').value = x.x || '';
+  $('#tkFT').textContent = 'แก้ไข / เลื่อนภารกิจ'; $('#tkAdd').textContent = '💾 บันทึกการแก้ไข'; $('#tkCancel').style.display = 'block'; $('#tkW').style.display = 'block';
+  $('#tkForm').scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
+$('#tkAdd').onclick = function () {
+  var x = norm($('#tkX').value), k = isoKey($('#tkAD').value);
+  if (!k) return show('กรุณาเลือกวันที่', 1, '#tkMsg');
+  if (!x && !TKC) return show('กรุณาเลือกหมวดหรือพิมพ์รายละเอียด', 1, '#tkMsg');
+  var body = { action: TKE ? 'editTask' : 'addTask', d: k, t: $('#tkT').value, c: TKC, x: x }; if (TKE) body.id = TKE;
+  var ed = !!TKE;
+  act(body, '#tkMsg', ed ? 'บันทึกการแก้ไขเรียบร้อย' : 'เพิ่มภารกิจเรียบร้อย', function () { $('#tkD').value = $('#tkAD').value; tkReset(); drawTask(); });
+};
+
+/* ---------- ลบรายการ (ลา/ภารกิจ) ---------- */
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('[data-del]'); if (!b) return;
+  var lv = b.dataset.del === 'lv'; if (!confirm(lv ? 'ลบรายการลานี้?' : 'ลบภารกิจนี้?')) return;
+  act({ action: lv ? 'delLeave' : 'delTask', id: b.dataset.id }, lv ? '#lvMsg' : '#tkMsg', 'ลบเรียบร้อย');
+});
 load();
 </script></body></html>
